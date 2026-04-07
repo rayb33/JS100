@@ -1,2 +1,2 @@
-# LS100-JavaScript
-LaunchSchool! LS100, Introduction to Programming with JavaScript Book
+# JS100-JavaScript
+LaunchSchool! JS100, Introduction to Programming with JavaScript Book
